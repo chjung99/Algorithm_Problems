@@ -166,6 +166,7 @@
 | [0938-range-sum-of-bst](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0938-range-sum-of-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1302-deepest-leaves-sum/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search Tree
@@ -204,6 +205,7 @@
 | [0938-range-sum-of-bst](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0938-range-sum-of-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1302-deepest-leaves-sum/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
@@ -225,6 +227,7 @@
 | [0938-range-sum-of-bst](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0938-range-sum-of-bst/) | Easy |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1302-deepest-leaves-sum/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -242,6 +245,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1302-deepest-leaves-sum](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1302-deepest-leaves-sum/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
