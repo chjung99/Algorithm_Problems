@@ -364,6 +364,7 @@
 | [0342-power-of-four](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/0380-insert-delete-getrandom-o1/) | Medium |
+| [0415-add-strings](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0415-add-strings/) | Easy |
 | [0507-perfect-number](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -427,6 +428,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0392-is-subsequence/) | Easy |
+| [0415-add-strings](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0415-add-strings/) | Easy |
 | [0709-to-lower-case](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0771-jewels-and-stones/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0804-unique-morse-code-words/) | Easy |
@@ -663,6 +665,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0067-add-binary/) | Easy |
+| [0415-add-strings](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/0415-add-strings/) | Easy |
 | [1389-create-target-array-in-the-given-order](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/1389-create-target-array-in-the-given-order/) | Easy |
 | [1603-design-parking-system](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/1603-design-parking-system/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/chjung99/Algorithm_Problems/tree/main/LeetCode/Easy/1688-count-of-matches-in-tournament/) | Easy |
